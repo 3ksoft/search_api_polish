@@ -1,0 +1,2 @@
+# Only PHP needs access to the dictionary.
+Require all denied

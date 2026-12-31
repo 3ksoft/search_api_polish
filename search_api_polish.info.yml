@@ -1,0 +1,7 @@
+name: Search API Polish
+type: module
+description: 'Adds Polish word forms to Search API indexes and queries.'
+package: Search
+core_version_requirement: ^11
+dependencies:
+  - search_api:search_api

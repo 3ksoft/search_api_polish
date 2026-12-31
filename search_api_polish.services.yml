@@ -1,0 +1,6 @@
+services:
+  search_api_polish.dictionary:
+    class: Drupal\search_api_polish\Dictionary\PolishDictionary
+  search_api_polish.indexed_words:
+    class: Drupal\search_api_polish\IndexedWords
+    arguments: ['@keyvalue']

@@ -1,0 +1,10 @@
+plugin.plugin_configuration.search_api_processor.search_api_polish_lemmatizer:
+  type: search_api.fields_processor_configuration
+  label: 'Polish lemmatizer settings'
+  mapping:
+    ignore_unknown_words:
+      type: boolean
+      label: 'Ignore unknown search words'
+    synonyms:
+      type: text
+      label: 'Synonym rules'

@@ -1,0 +1,12 @@
+{
+  "name": "drupal/search_api_polish",
+  "description": "Polish lemmatization for Drupal Search API using a local PoliMorf dictionary.",
+  "type": "drupal-module",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "drupal/core": "^11",
+    "drupal/search_api": "^1.43",
+    "ext-zlib": "*",
+    "ext-mbstring": "*"
+  }
+}

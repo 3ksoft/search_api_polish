@@ -1,0 +1,6 @@
+Dictionary: pl.waw.ipipan.polimorf-2026.12.14
+File: polimorf-20261213.tab.gz
+Downloaded from: https://download.sgjp.pl/morfeusz/current/
+SHA-256 of the source: 339a36d27ee280daba38b0c53925e840882625663fbc8273f544e93cd79cb57f
+SHA-256 of pl.slownik: aebac7d93cc6c8ef34968e7e43ba1b72e1d7835fa845b98f26bcf646a9d089b2
+Built with: tools/build-dictionary.ts, Bun 1.4.5
